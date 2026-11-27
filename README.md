@@ -62,7 +62,7 @@ My PhD research focuses on developing data-driven models and using advanced geos
 ## 📫 Connect with Me
 
 <p align="left">
-  <a href="https://www.lboro.ac.uk/departments/abce/staff/mohamed-shamroukh-mohamed-mahmoud/" target="_blank"><img src="https://img.shields.io/badge/Loughborough_Uni-C81F7A?style=for-the-badge&logo=loughborough-university&logoColor=white" alt="Staff Profile"></a>
+  <a href="https://www.lboro.ac.uk/schools/abce/staff/mohamed-shamroukh-mohamed-mahmoud/" target="_blank"><img src="https://img.shields.io/badge/Loughborough_Uni-C81F7A?style=for-the-badge&logo=loughborough-university&logoColor=white" alt="Staff Profile"></a>
   <a href="https://www.linkedin.com/in/mohamed-shamroukh-348083126/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://scholar.google.co.uk/citations?user=BUM-R3QAAAAJ&hl=en" target="_blank"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://x.com/mohamed_shm3" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"></a>
