@@ -58,14 +58,6 @@ Alongside my PhD research on predictive pedestrian mobility modelling and digita
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedShamroukh&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Mohamed's Top Languages" />
-</p>
-
----
-
 ## 📫 Connect with Me
 
 <p align="left">
